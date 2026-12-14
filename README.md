@@ -2,6 +2,14 @@
 
 # 写道 · Xiedao
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Latest Release](https://img.shields.io/github/v/release/Daizhdd/xiedao)](https://github.com/Daizhdd/xiedao/releases)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-blue)](#windows-直接使用)
+[![Python](https://img.shields.io/badge/Python-3.13-blue)](#从源码运行)
+[![PySide6](https://img.shields.io/badge/UI-PySide6-green)](#从源码运行)
+
+**Xiedao is a free, open-source desktop workbench for AI-assisted novel writing — plan your book, draft chapter by chapter, keep story memory and foreshadowing, and review drafts with evidence from your own text. Bring your own model API key (OpenAI-compatible services, DeepSeek, or local Ollama).**
+
 免费的开源 AI 小说写作桌面工具。把书架、规划、正文、故事记忆和审稿放在同一个本地工作区，让作者可以查看过程、修改结果、停止任务并继续写作。
 
 **软件免费，源码以 MIT 许可证开放。模型服务由你自行配置；模型服务商可能收取 API 费用。**
